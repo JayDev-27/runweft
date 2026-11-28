@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="basket">
+  <testcase classname="basket.spec" name="normalizes a basket" time="0.06"/>
+  <testcase classname="basket.spec" name="defaults ISO currency" time="0.00">
+    <skipped message="Fixture intentionally skipped"/>
+  </testcase>
+</testsuite>

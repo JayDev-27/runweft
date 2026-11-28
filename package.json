@@ -1,0 +1,25 @@
+{
+  "name": "runweft",
+  "version": "0.1.0",
+  "description": "Local JUnit triage with baseline history, explicit report coverage, and portable handoffs.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "runweft": "bin/runweft.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "examples"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node bin/runweft.js demo"
+  },
+  "dependencies": {
+    "saxes": "6.0.0"
+  }
+}

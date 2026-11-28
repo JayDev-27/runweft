@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="chromium">
+  <testcase classname="chromium.spec" name="opens cart" time="0.62"/>
+  <testcase classname="chromium.spec" name="applies coupon" time="0.62"/>
+  <testcase classname="chromium.spec" name="confirms checkout" time="0.62"/>
+</testsuite>

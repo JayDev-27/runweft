@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="checkout">
+  <testcase classname="checkout.spec" name="applies tax band" time="0.35">
+    <failure message="Fixture assertion failed"/>
+  </testcase>
+  <testcase classname="checkout.spec" name="renders price summary" time="0.59"/>
+  <testcase classname="checkout.spec" name="keeps delivery date" time="0.15">
+    <failure message="Fixture assertion failed"/>
+  </testcase>
+  <testcase classname="checkout.spec" name="holds inventory" time="0.09"/>
+  <testcase classname="checkout.spec" name="splits delivery windows" time="0.17">
+    <failure message="Fixture assertion failed"/>
+  </testcase>
+</testsuite>

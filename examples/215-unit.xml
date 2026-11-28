@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="basket">
+  <testcase classname="basket.spec" name="normalizes a basket" time="0.05"/>
+  <testcase classname="basket.spec" name="defaults ISO currency" time="0.08"/>
+  <testcase classname="basket.spec" name="preserves line order" time="0.07"/>
+</testsuite>

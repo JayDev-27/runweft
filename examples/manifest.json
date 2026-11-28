@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "lanes": [
+    "api",
+    "unit",
+    "browser"
+  ],
+  "baseline": [
+    {
+      "id": "main-214",
+      "reports": {
+        "api": "214-api.xml",
+        "unit": "214-unit.xml",
+        "browser": "214-browser.xml"
+      }
+    },
+    {
+      "id": "main-215",
+      "reports": {
+        "api": "215-api.xml",
+        "unit": "215-unit.xml",
+        "browser": "215-browser.xml"
+      }
+    },
+    {
+      "id": "main-216",
+      "reports": {
+        "api": "216-api.xml",
+        "unit": "216-unit.xml",
+        "browser": "216-browser.xml"
+      }
+    }
+  ],
+  "candidate": {
+    "id": "cart-refactor",
+    "reports": {
+      "api": "candidate-api.xml",
+      "unit": "candidate-unit.xml",
+      "browser": null
+    }
+  }
+}
