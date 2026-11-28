@@ -83,13 +83,13 @@ export function compareRuns({ lanes, baseline, candidate }, { hideNames = false 
       }
       let kind = classify(entry, counts, complete);
       let timing = null;
-      if (!kind && entry?.outcome === 'pass' && entry.time !== null &&
+      if (entry?.outcome === 'pass' && entry.time !== null &&
           samples.length >= timingRule.minimumSamples) {
         const baselineSeconds = median(samples);
         const increase = entry.time - baselineSeconds;
         if (increase + Number.EPSILON >= timingRule.minimumSeconds &&
             entry.time + Number.EPSILON >= baselineSeconds * (1 + timingRule.minimumRatio)) {
-          kind = 'slower';
+          kind ??= 'slower';
           timing = { baselineSeconds, candidateSeconds: entry.time, samples: samples.length };
         }
       }

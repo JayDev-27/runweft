@@ -97,6 +97,22 @@ test('uses only known passing times and both slowdown thresholds', () => {
     { baselineSeconds: 0.1, candidateSeconds: 0.2, samples: 2 });
 });
 
+test('keeps slowdown evidence on a recovered case', () => {
+  const runWith = (id, outcome, time) => ({
+    id, reports: new Map([['api', parseJUnit(xml(caseXml('save', outcome, time)))]]),
+  });
+  const baseline = [
+    runWith('First', '', '0.25'),
+    runWith('Second', '', '0.25'),
+    runWith('Third', '<failure/>', '0.01'),
+  ];
+  const report = compareRuns({ lanes: ['api'], baseline, candidate: runWith('Candidate', '', '1') });
+  assert.equal(report.findings.length, 1);
+  assert.equal(report.findings[0].kind, 'recovered');
+  assert.deepEqual(report.findings[0].timing, { baselineSeconds: 0.25, candidateSeconds: 1, samples: 2 });
+  assert.equal(report.gate.findings, 0);
+});
+
 test('compares three reports from Node’s JUnit reporter and gates a clean run', async (t) => {
   const dir = await mkdtemp(join(tmpdir(), 'runweft-node-'));
   t.after(() => rm(dir, { recursive: true }));

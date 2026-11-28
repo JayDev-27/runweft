@@ -72,6 +72,8 @@ The [complete demo manifest](examples/manifest.json) uses synthetic checkout tes
 | Slower | A passing case took at least 100 ms and 25% longer than the median of at least two known passing baseline durations. |
 | Now passing | The candidate passed after at least one observed baseline failure. |
 
+When a now-passing case also meets the slowdown thresholds, its recovery finding includes the baseline median and candidate duration.
+
 The report coverage table shows testcase counts or calls out an **empty** or **unavailable** report. Candidate coverage gaps appear once per lane. Prior cases in those lanes lack candidate evidence and stay out of the per-case findings.
 
 By default a successfully generated report exits `0`. With `--gate`, new failures, new failing cases, uncertain failures, case absences, newly skipped cases, and candidate coverage gaps produce exit `1`. Input and usage errors exit `2`. ANSI color follows the terminal and honors `NO_COLOR`.
