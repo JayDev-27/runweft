@@ -17,7 +17,8 @@
   ],
   "scripts": {
     "test": "node --test",
-    "demo": "node bin/runweft.js demo"
+    "demo": "node bin/runweft.js demo",
+    "build": "node demo/build.mjs"
   },
   "dependencies": {
     "saxes": "6.0.0"
